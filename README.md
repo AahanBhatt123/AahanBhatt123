@@ -1,6 +1,6 @@
 # Hi, I'm Aahan
 
-I study Mechatronics Engineering at the University of Waterloo. I'm interested in robotics software, controls and state estimation, and I'm looking for a **Winter 2027 (Jan to Apr) co-op**.
+I study Mechatronics Engineering at the University of Waterloo. I'm interested in robotics software, controls and state estimation.
 
 ## What I've worked on
 
