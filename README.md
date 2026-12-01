@@ -1,24 +1,22 @@
-# Hi, I'm Aahan
+# Aahan Bhatt
 
-I study Mechatronics Engineering at the University of Waterloo. I'm interested in robotics software, controls and state estimation.
+Mechatronics Engineering at the University of Waterloo. I build estimation and control software and the hardware it runs on, and I'm most interested in robotics software and controls.
 
-## What I've worked on
+## Co-op: Engineering Ideas Clinic, University of Waterloo (May–Aug 2026)
 
-**[DIYStrikeMaster](https://github.com/AahanBhatt123/DIYStrikeMaster)**: A football launcher cart. An Arduino Mega drives four servo motors. I designed the cart in SolidWorks and 3D printed the housing.
+I built two of the challenge subproblems used by 200+ students:
 
-**[ADC-ServoPWM](https://github.com/AahanBhatt123/ADC-ServoPWM)**: An STM32F072 Nucleo reads an external ADC over SPI and drives a servo with timer PWM, using the STM32 HAL. I built this in the WARG embedded bootcamp.
+- **[Flight routing](https://github.com/AahanBhatt123/airport-automation-challenge/tree/main/air-traffic-control)**, Brock Solutions Airport Automation Challenge: aircraft tracking with dead reckoning and a six-state EKF, cutting worst-case error by 80% versus raw reports.
+- **[Controls and Instrumentation](https://github.com/AahanBhatt123/nuclear-innovation-challenge/tree/main/Controls%20and%20Instrumentation)**, CNL Nuclear Innovation Challenge: a 10-state reactor control simulator (EKF, PID rod control, independent SCRAM supervisor), plus Arduino thermal and dye test rigs with their wiring guide.
 
-**WARG ZeroPilot EKF**: I ported the team's Python extended Kalman filter to embedded C++ using CMSIS-DSP on an STM32F7 flight controller.
+## Design team: Waterloo Aerial Robotics Group
 
-## Tools
+- **[ZeroPilot attitude EKF](https://github.com/UWARG/efs-zeropilot-4.0/blob/main/zeropilot4.0/src/attitude_manager/ahrs_ekf.cpp)**: ported the drone's attitude and heading estimator from Python to C++ with CMSIS-DSP on an STM32F7.
 
-- **Languages:** C, C++, Python
-- **Embedded:** STM32 HAL, CMSIS-DSP, Arduino, SPI, UART/RS232
-- **Mechanical:** SolidWorks, AutoCAD, 3D printing, lathe and mill
+## Projects
 
-## Next up
-
-ROS 2, localization and SLAM, building on my estimation work.
+- **[DIYStrikeMaster](https://github.com/AahanBhatt123/DIYStrikeMaster)**: a servo-driven target cart, designed in SolidWorks, 3D printed, Arduino Mega.
+- **[ADC-ServoPWM](https://github.com/AahanBhatt123/ADC-ServoPWM)**: STM32 HAL reading an external ADC over SPI and driving a servo with timer PWM.
 
 ## Contact
 
