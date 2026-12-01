@@ -19,3 +19,7 @@ I study Mechatronics Engineering at the University of Waterloo. I'm interested i
 ## Next up
 
 ROS 2, localization and SLAM, building on my estimation work.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/aahan-bhatt-a76496310/)
